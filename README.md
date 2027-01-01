@@ -44,7 +44,7 @@ These are real pictures of the 0.2.0 source (1 January 2027). They come from a f
 | Part | Language | What it is |
 | --- | --- | --- |
 | Desktop window (`Seravex.exe`) | **Rust** (tao + wry) | native window on WebView2 (Windows) or WebKitGTK (Linux); no Electron |
-| SERAVEX model engine (`seravex-engine`) | **Rust** + CUDA | the owner's own model: training, inference server, INT8, 25GbE two-PC cluster. Not in the installer; you bring any model server instead |
+| SERAVEX engine (`seravex-engine`, on RustingBrain) | **Rust** + CUDA | a general engine for training and serving models, not tied to one model. It trains one model across two PCs as one unit over dual 25GbE, serves the chat-completions protocol, and quantizes to INT8. RustingBrain also loads Hugging Face LLaMA/Mistral and ONNX models. Not in the installer yet; until then you can point SERAVEX at any model server |
 | Training and GPU control (`rlt`) | **Rust** | VRAM/NVMe control, tokenizer, training dashboard (owner's PC) |
 | App server: chat, memory, tools, agents | Node.js | built-in `node:sqlite` with FTS5; no other dependencies |
 
