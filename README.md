@@ -81,7 +81,7 @@ How big a local model fits: this is a common rule of thumb for 4-bit quantized m
 
 | Measured | Result |
 | --- | ---: |
-| Questions answered right about the owner's own facts, office model, with memory and vault / without (27 Dec 2026) | **26 / 26** vs 1 / 26 |
+| Questions answered right about the owner's own facts with SERAVEX memory and vault / without, on a 9B local model (27 Dec 2026) | **26 / 26** vs 1 / 26 |
 | Automated tests, on Linux and on Windows (GitHub Actions, Windows Server) | **56 / 56 pass** |
 | Status panel answer, repeated polls (5-second shared cache) | 326 ms → **1 ms** |
 | Installer size (with Node.js) | 27 MB |
