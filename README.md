@@ -39,6 +39,15 @@ These are real pictures of the 0.2.0 source (1 January 2027). They come from a f
   - **Friends:** invited friends can chat through a tunnel, but they get no tools and cannot write to your memory.
   - **Friend PCs:** they can lend compute by claiming and answering jobs.
 
+## Built with Rust
+
+| Part | Language | What it is |
+| --- | --- | --- |
+| Desktop window (`Seravex.exe`) | **Rust** (tao + wry) | native window on WebView2 (Windows) or WebKitGTK (Linux); no Electron |
+| SERAVEX model engine (`seravex-engine`) | **Rust** + CUDA | the owner's own model: training, inference server, INT8, 25GbE two-PC cluster. Not in the installer; you bring any model server instead |
+| Training and GPU control (`rlt`) | **Rust** | VRAM/NVMe control, tokenizer, training dashboard (owner's PC) |
+| App server: chat, memory, tools, agents | Node.js | built-in `node:sqlite` with FTS5; no other dependencies |
+
 ## What it can do on each kind of PC
 
 SERAVEX itself does not need a graphics card: the model server you connect does the heavy work. What the card changes:
